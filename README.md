@@ -1,5 +1,5 @@
 
-# AI Trip Planner – AI-Powered Travel Planning Application
+# TraveMate AI – AI-Powered Travel Planning Application
 
 TravelMate AI is a full-stack web application that helps users generate, save, and manage personalized travel itineraries using AI.
 
